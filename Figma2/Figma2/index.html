@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust — Welcome to Dream Travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo">Wanderlust</a>
+
+      <!-- Tablet / Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#top" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <div class="btn-header-cta">Book Now</div>
+      </nav>
+
+      <!-- Mobile Hamburger Icon -->
+      <div class="mobile-menu-btn" aria-hidden="true">
+        <img src="assets/menu.svg" alt="" width="22.5" height="15" />
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-bg.png" alt="" class="hero-bg-img" />
+        <div class="hero-gradient"></div>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-heading-wrap">
+          <h1 id="hero-heading" class="hero-heading">WELCOME TO DREAM TRAVEL</h1>
+        </div>
+        <div class="hero-subtitle-wrap">
+          <p class="hero-subtitle">
+            Find your next adventure here. Explore pristine beaches, towering mountains, and vibrant cities with our curated travel experiences.
+          </p>
+        </div>
+        <div class="btn-hero-cta">
+          <span>Book Now</span>
+          <img src="assets/arrow-right.svg" alt="" width="16" height="16" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Destinations Section -->
+    <section class="destinations-section" id="destinations" aria-labelledby="destinations-heading">
+      <div class="section-header">
+        <h2 id="destinations-heading" class="section-title">Featured Destinations</h2>
+        <p class="section-subtitle">
+          Discover our most popular travel spots curated just for you.
+        </p>
+      </div>
+
+      <div class="destinations-grid">
+        <article class="destination-card">
+          <div class="card-media">
+            <img
+              src="assets/maldives.png"
+              alt="Overwater bungalows in the crystal clear turquoise waters of the Maldives"
+              class="card-image"
+            />
+            <span class="price-badge">From $1,299</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Maldives</h3>
+            <p class="card-description">
+              Experience ultimate luxury in crystal clear waters and pristine white sand beaches.
+            </p>
+            <div class="btn-card">Learn More</div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="card-media">
+            <img
+              src="assets/swiss-alps.png"
+              alt="Cozy wooden chalet nestled in the snowy Swiss Alps at dusk"
+              class="card-image"
+            />
+            <span class="price-badge">From $899</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Swiss Alps</h3>
+            <p class="card-description">
+              Hit the slopes or relax in a cozy chalet with breathtaking mountain views.
+            </p>
+            <div class="btn-card">Learn More</div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="card-media">
+            <img
+              src="assets/safari.png"
+              alt="Herd of elephants walking across golden savannah plains at sunset"
+              class="card-image"
+            />
+            <span class="price-badge">From $2,499</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Safari Adventure</h3>
+            <p class="card-description">
+              Witness extraordinary wildlife in their natural habitat across vast plains.
+            </p>
+            <div class="btn-card">Learn More</div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="card-media">
+            <img
+              src="assets/tokyo.png"
+              alt="Illuminated neon streets and bustling crosswalk in Tokyo City at night"
+              class="card-image"
+            />
+            <span class="price-badge">From $1,599</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tokyo City</h3>
+            <p class="card-description">
+              Immerse yourself in a vibrant metropolis blending deep tradition with modern tech.
+            </p>
+            <div class="btn-card">Learn More</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="about-container">
+        <h2 id="about-heading" class="section-title">About Us</h2>
+        <div class="about-card">
+          <div class="about-decorative-blob" aria-hidden="true"></div>
+          <p class="about-copy">
+            We are a passionate team of travelers dedicated to helping you find the perfect getaway. From sunny beaches to snowy mountains, we handle all the details so you can enjoy the journey. Our mission is to make exploration effortless, providing curated itineraries and seamless booking experiences that let you focus on making memories.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Wanderlust</div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#privacy" class="footer-link">Privacy Policy</a>
+        <a href="#terms" class="footer-link">Terms of Service</a>
+        <a href="#contact" class="footer-link">Contact Us</a>
+        <a href="#faq" class="footer-link">FAQ</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p class="footer-copyright">
+          © 2024 Wanderlust Travel Agency. All rights reserved.
+        </p>
+        <a href="#top" class="back-to-top">
+          <span>Back to Top</span>
+          <img src="assets/arrow-up.svg" alt="" width="9.33333" height="9.33333" />
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
